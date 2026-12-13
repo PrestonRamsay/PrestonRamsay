@@ -1,31 +1,29 @@
-### Welcome to my GitHub profile! 😎 ✨
+### Hi, I'm Preston 👋
 
 ![](https://raw.githubusercontent.com/PrestonRamsay/PrestonRamsay/master/images/Banner.png)
 
-### Personal Summary
-Coding is a very exciting field to be in because there are endlessly ways to be creative when designing a new application. It also provides unique and challenging problems that I enjoy working through on a daily basis. I am a deep-thinker and a hard-worker which means I can thrive independently. But, I consider myself a dynamic individual, because I love working with others doing pair-programming or group programming, because I like hearing about different ways of thinking and connecting with like-minded people. I am very enthusiastic about learning new concepting and understanding all that I can.
+I'm a quality engineer moving into AI engineering. I spent 6 years at PNC writing test automation (500+ Java tests, regression cycles cut from 3–5 days to 1). Now I build LLM and ML systems in Python, and I test them the same way: golden sets, metrics, and CI.
 
-![](https://media1.tenor.com/images/a1dc7b615d8c45e690d47530abc2e1e5/tenor.gif?itemid=4801343)
+Open to **AI Engineer**, **SDET** and **AI evaluation** roles, in Cincinnati or remote.
 
+#### ⭐️ &nbsp; Projects
 
-#### ⭐️ &nbsp;  My Favorite Repositories
+**[SRD Rules Assistant](https://github.com/PrestonRamsay/dnd-rules-assistant)**: RAG over a 403-page rules PDF
+- Hybrid search (sentence-transformer embeddings + a hand-written BM25, merged with reciprocal rank fusion); Claude answers only from the retrieved passages, cites pages, and says when something isn't covered.
+- A 30-question golden set runs in CI with 91 offline tests. Retrieval hit@5 went from 0.87 to 0.97 and MRR from 0.72 to 0.87.
 
-1️⃣ &nbsp; [D&D Character Creator](https://github.com/PrestonRamsay/DnD-Character-Creator) - A commnad line program that generates a D&D character sheet for you based on your preferences.
+**[Pulse](https://github.com/PrestonRamsay/pulse)**: predicting MBTA bus delays
+- Pipeline loading 7.5M bus stop events into PostgreSQL, with a daily pull from the MBTA API.
+- 38 tracked MLflow runs (logistic regression, gradient-boosted trees, PyTorch); the final model reached 0.75 AUC on held-out weeks vs. 0.68 for a schedule-only baseline.
 
-2️⃣ &nbsp; [Vending Machine Program](https://github.com/PrestonRamsay/Vending-Machine-Program) - A program that emulates a digital vending machine, writing logs and sales report to text files.
+**[Pulse API](https://github.com/PrestonRamsay/pulse-api)**: serving that model
+- FastAPI + Docker, request validation and API-key auth, 39 pytest tests, 12.5 ms p95 latency.
 
-3️⃣ &nbsp; [TEnmo Capstone](https://github.com/PrestonRamsay/TEnmo-Capstone) - A program that utilizes SQL and an API to model an MVC relationship between a client and a server.
+#### 🛠 &nbsp; Tools
 
-#### 🎓  &nbsp; What I'm Learning
+Python · Claude API · RAG · LLM evaluation · scikit-learn · PyTorch · MLflow · FastAPI · Docker · pytest · Java · Selenium · Cucumber · Karate · SQL
 
-* C#
-* Java
-* Vue
-* Python
-
-#### 📫 &nbsp;  How to reach me
-
-The best ways to reach me are through email or LinkedIn!
+#### 📫 &nbsp; How to reach me
 
 ![](https://raw.githubusercontent.com/PrestonRamsay/PrestonRamsay/master/images/email.png) preston.ramsay@outlook.com
 [![LinkedIn](https://raw.githubusercontent.com/PrestonRamsay/PrestonRamsay/master/images/linkedin.png)](https://www.linkedin.com/in/prestonramsay/) www.linkedin.com/in/prestonramsay/
